@@ -21,3 +21,4 @@ Từ tên file, tên thư mục (`Loop_96BPM_Am.wav`, `Drums/Kick 01.wav`) và d
 
 ## Mã nguồn
 `main.js` cửa sổ, đọc file, kéo thả · `preload.js` cầu nối · `app/app.js` giao diện · `app/files.js` đọc thông tin file · `app/demo.js` thư viện demo
+<img width="1360" height="800" alt="image" src="https://github.com/user-attachments/assets/31b6dbee-1a01-41b3-9e2a-cc09cda35cce" />
